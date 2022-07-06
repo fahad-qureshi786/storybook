@@ -3,9 +3,9 @@
   "version": "7.0.0-alpha.10",
   "private": true,
   "scripts": {
-    "build": "cross-env NODE_ENV=production webpack --progress --hide-modules",
-    "build-storybook": "storybook build",
-    "dev": "cross-env NODE_ENV=development webpack-dev-server --open --hot",
+    "build": "node init && cross-env NODE_ENV=production webpack --progress --hide-modules",
+    "build-storybook": "node init && storybook build",
+    "dev": "node init && cross-env NODE_ENV=development webpack-dev-server --open --hot",
     "storybook": "storybook dev -p 9009 --no-manager-cache"
   },
   "dependencies": {

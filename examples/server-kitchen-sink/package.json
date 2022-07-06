@@ -8,9 +8,9 @@
   "author": "",
   "main": "index.js",
   "scripts": {
-    "build-storybook": "storybook build",
+    "build-storybook": "node init && storybook build",
     "server": "PORT=1337 nodemon server.js",
-    "start": "concurrently \"yarn server\" \"yarn storybook\"",
+    "start": "node init && concurrently \"yarn server\" \"yarn storybook\"",
     "storybook": "SERVER_PORT=1137 storybook dev -p 9006 --quiet"
   },
   "devDependencies": {
