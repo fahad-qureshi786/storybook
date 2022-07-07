@@ -3,8 +3,8 @@
   "version": "6.5.0-rc.1",
   "private": true,
   "scripts": {
-    "build": "vue-cli-service build",
-    "build-storybook": "build-storybook",
+    "build": "node init && vue-cli-service build",
+    "build-storybook": "node init && build-storybook",
     "serve": "vue-cli-service serve",
     "storybook": "start-storybook -p 6006 --no-manager-cache"
   },

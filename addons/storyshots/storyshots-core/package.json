@@ -38,7 +38,7 @@
     "*.d.ts"
   ],
   "scripts": {
-    "build-storybook": "build-storybook",
+    "build-storybook": "node init && build-storybook",
     "example": "jest storyshot.test",
     "prepare": "node ../../../scripts/prepare.js",
     "storybook": "start-storybook -p 6006"
