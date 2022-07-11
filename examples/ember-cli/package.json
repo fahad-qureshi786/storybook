@@ -4,8 +4,8 @@
   "private": true,
   "scripts": {
     "--build-storybook": "yarn storybook-prebuild && storybook build",
-    "build": "ember build --output-path ember-output",
-    "dev": "ember serve",
+    "build": "node init && ember build --output-path ember-output",
+    "dev": "node init && ember serve",
     "storybook": "yarn build && storybook dev -p 9009 --no-manager-cache",
     "storybook-prebuild": "yarn build && shx cp -r public/* ember-output",
     "storybook:dev": "yarn dev & storybook dev -p 9009"

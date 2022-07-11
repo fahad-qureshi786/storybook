@@ -31,7 +31,7 @@
     "*.d.ts"
   ],
   "scripts": {
-    "build-storybook": "sb build",
+    "build-storybook": "node init && sb build",
     "example": "jest storyshot.test",
     "prepare": "node ../../../scripts/prepare.js",
     "storybook": "yarn sb dev -p 6006"

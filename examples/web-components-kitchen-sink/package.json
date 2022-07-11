@@ -8,7 +8,7 @@
   "author": "",
   "main": "index.js",
   "scripts": {
-    "build-storybook": "storybook build",
+    "build-storybook": "node init && storybook build",
     "generate-custom-elements-manifest": "yarn custom-elements-manifest analyze --litelement --dev --exclude \"./**/*.stories.ts\" --exclude \"./storybook-static\"",
     "storybook": "storybook dev -p 9006 --no-manager-cache"
   },
