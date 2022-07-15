@@ -46,15 +46,16 @@
       "examples/*",
       "!examples/web-components-kitchen-sink",
       "lib/*",
-      "lib/cli/test/run/*"
+      "lib/cli/test/run/*",
+      "thirdparty/*"
     ]
   },
   "scripts": {
     "await-serve-storybooks": "wait-on http://localhost:8001",
     "bootstrap": "node ./scripts/bootstrap.js",
-    "build": "node ./scripts/build-package.js",
-    "build-manager": "node -r esm ./scripts/build-manager.js",
-    "build-storybooks": "cross-env STORYBOOK_DISPLAY_WARNING=true DISPLAY_WARNING=true node -r esm ./scripts/build-storybooks.js",
+    "build": "node init && node ./scripts/build-package.js",
+    "build-manager": "node init && node -r esm ./scripts/build-manager.js",
+    "build-storybooks": "node init && cross-env STORYBOOK_DISPLAY_WARNING=true DISPLAY_WARNING=true node -r esm ./scripts/build-storybooks.js",
     "changelog": "pr-log --sloppy --cherry-pick",
     "changelog:next": "pr-log --sloppy --since-prerelease",
     "clean:dist": "del **/dist",
@@ -72,9 +73,9 @@
     "publish:debug": "npm run publish:latest -- --npm-tag=debug --no-push",
     "publish:latest": "lerna publish --exact --concurrency 1 --force-publish",
     "publish:next": "npm run publish:latest -- --npm-tag=next",
-    "run-chromatics": "node -r esm ./scripts/run-chromatics.js",
+    "run-chromatics": "node init && node -r esm ./scripts/run-chromatics.js",
     "serve-storybooks": "http-server ./built-storybooks -p 8001",
-    "start": "yarn workspace official-storybook storybook --no-manager-cache",
+    "start": "node init && yarn workspace official-storybook storybook --no-manager-cache",
     "test": "NODE_OPTIONS=--max_old_space_size=4096 jest",
     "test-puppeteer": "jest --projects examples/official-storybook/storyshots-puppeteer",
     "test:cli": "npm --prefix lib/cli run test",
