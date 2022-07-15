@@ -3,7 +3,7 @@
   "version": "6.5.0-rc.1",
   "private": true,
   "scripts": {
-    "build-storybook": "build-storybook",
+    "build-storybook": "node init && build-storybook",
     "storybook": "start-storybook -p 9009 --no-manager-cache"
   },
   "dependencies": {

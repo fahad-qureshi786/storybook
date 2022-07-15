@@ -3,9 +3,9 @@
   "version": "6.5.0-rc.1",
   "private": true,
   "scripts": {
-    "build": "ember build --output-path ember-output",
-    "build-storybook": "yarn storybook-prebuild && build-storybook",
-    "dev": "ember serve",
+    "build": "node init && ember build --output-path ember-output",
+    "build-storybook": "node init && yarn storybook-prebuild && build-storybook",
+    "dev": "node init && ember serve",
     "storybook": "yarn build && start-storybook -p 9009 --no-manager-cache",
     "storybook-prebuild": "yarn build && shx cp -r public/* ember-output",
     "storybook:dev": "yarn dev & start-storybook -p 9009"
